@@ -1,0 +1,192 @@
+{
+  "trip": {
+    "name": "Discover Gidi — Mexico City 2026",
+    "timezone": "America/Mexico_City",
+    "morning_message_hour": 7
+  },
+  "links": {
+    "hotel": {
+      "name": "Sheraton Maria Isabel — Mexico City Reforma",
+      "address": "Av. P.º de la Reforma 325, Cuauhtémoc, 06500 Ciudad de México, CDMX, Mexico",
+      "maps_url": "https://maps.app.goo.gl/sheraton-maria-isabel"
+    },
+    "form": {
+      "label": "Travel Info Form",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9tJWxnH0NPq_oFB_a_bWwZq0zqf1AWDcBZ4tnvnxIsZB3qg/viewform"
+    },
+    "lookbook": {
+      "label": "Lookbook",
+      "url": "https://www.canva.com/design/DAHDZeyO86w/QuzW71SwELQrnbsin_gR8w/view?utm_content=DAHDZeyO86w&utm_campaign=designshare&utm_medium=link&utm_source=viewer"
+    }
+  },
+  "days": [
+    {
+      "date": "2026-05-22",
+      "label": "Day 1 — Arrival Day",
+      "events": [
+        {
+          "name": "Arrivals & Check-In",
+          "time": "10:00",
+          "location": "Sheraton Maria Isabel (Desk opens at 10:00 AM)",
+          "reminder": false
+        },
+        {
+          "name": "DG Welcome Mixer",
+          "time": "17:30",
+          "location": "Sheraton Maria Isabel",
+          "reminder": true
+        },
+        {
+          "name": "Surprise Outing! 🎉",
+          "time": "20:00",
+          "location": "To Be Announced",
+          "reminder": true
+        },
+        {
+          "name": "Diaspora CDMX",
+          "time": "23:00",
+          "location": "ASTRO",
+          "reminder": true
+        }
+      ]
+    },
+    {
+      "date": "2026-05-23",
+      "label": "Day 2 — Discover CDMX",
+      "events": [
+        {
+          "name": "Breakfast",
+          "time": "06:30",
+          "location": "Sheraton Maria Isabel",
+          "reminder": false
+        },
+        {
+          "name": "🚌 Bus Departs — Discover CDMX Walking Tour",
+          "time": "10:00",
+          "location": "Sheraton Maria Isabel lobby",
+          "reminder": true
+        },
+        {
+          "name": "Discover CDMX Walking Tour",
+          "time": "10:30",
+          "location": "Plaza de las Tres Culturas · Bellas Artes · Centro Histórico · Templo Mayor",
+          "reminder": false
+        },
+        {
+          "name": "Free Time 🕐",
+          "time": "13:00",
+          "location": "You choose!",
+          "reminder": false
+        },
+        {
+          "name": "🚌 Bus Departs — DG Opulence Dinner",
+          "time": "19:00",
+          "location": "Sheraton Maria Isabel lobby",
+          "reminder": true
+        },
+        {
+          "name": "DG Opulence Dinner 🍽️",
+          "time": "19:30",
+          "location": "Pandora Rooftop",
+          "reminder": false
+        },
+        {
+          "name": "DG After Dark Experience 🌙",
+          "time": "22:00",
+          "location": "TBD",
+          "reminder": true
+        }
+      ]
+    },
+    {
+      "date": "2026-05-24",
+      "label": "Day 3 — Hot Air Balloons + PIDGIN & PATOIS",
+      "events": [
+        {
+          "name": "🚌 Bus Departs — Hot Air Balloon Experience",
+          "time": "04:30",
+          "location": "Sheraton Maria Isabel lobby",
+          "reminder": true
+        },
+        {
+          "name": "DG Hot Air Balloon Experience 🎈",
+          "time": "05:30",
+          "location": "San Martín de las Pirámides, Méx, Mexico",
+          "reminder": false
+        },
+        {
+          "name": "Breakfast",
+          "time": "10:00",
+          "location": "Sheraton Maria Isabel",
+          "reminder": false
+        },
+        {
+          "name": "🚌 Bus Departs — DG x PIDGIN + PATOIS",
+          "time": "16:30",
+          "location": "Sheraton Maria Isabel lobby",
+          "reminder": true
+        },
+        {
+          "name": "DG x PIDGIN + PATOIS 🎶",
+          "time": "17:00",
+          "location": "ZUZU Restaurante",
+          "reminder": false
+        }
+      ]
+    },
+    {
+      "date": "2026-05-25",
+      "label": "Day 4 — Giveback + CASA DG Pool Party",
+      "events": [
+        {
+          "name": "Breakfast",
+          "time": "06:00",
+          "location": "Sheraton Maria Isabel",
+          "reminder": false
+        },
+        {
+          "name": "🚌 Bus Departs — DG Giveback",
+          "time": "09:00",
+          "location": "Sheraton Maria Isabel lobby",
+          "reminder": true
+        },
+        {
+          "name": "DG Giveback 🤝",
+          "time": "09:30",
+          "location": "TBD",
+          "reminder": false
+        },
+        {
+          "name": "🚌 Bus Departs — CASA DG Pool Party",
+          "time": "14:30",
+          "location": "Sheraton Maria Isabel lobby",
+          "reminder": true
+        },
+        {
+          "name": "CASA DG Pool Party 🏊",
+          "time": "15:00",
+          "location": "Habita Hotel",
+          "reminder": false
+        }
+      ]
+    },
+    {
+      "date": "2026-05-26",
+      "label": "Day 5 — Departure Day",
+      "events": [
+        {
+          "name": "Breakfast",
+          "time": "06:00",
+          "location": "Sheraton Maria Isabel",
+          "reminder": false
+        },
+        {
+          "name": "Check Out & Departures 👋",
+          "time": "11:00",
+          "location": "Sheraton Maria Isabel",
+          "reminder": true
+        }
+      ]
+    }
+  ]
+}
