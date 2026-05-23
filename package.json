@@ -9,7 +9,7 @@
     "start": "bin/hubot -- -a groupme"
   },
   "engines": {
-    "node": "14.x"
+    "node": "20.x"
   },
   "dependencies": {
     "babel-cli": "^6.26.0",
