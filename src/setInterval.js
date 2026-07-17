@@ -10,7 +10,8 @@ var http = require("http");
     //http.get("http://thawing-beach-87774.herokuapp.com"); -- HAYWIRE
 //}, 1800000); // every 15 minutes (300000)
 
-setInterval(function(){http.get("https://cdmx26-724dfe28dfa3.herokuapp.com/")},360000);
+setInterval(function(){http.get("https://dg-brazil26-c59f335cf39e.herokuapp.com/")},360000);
+//setInterval(function(){http.get("https://cdmx26-724dfe28dfa3.herokuapp.com/")},360000);
 //setInterval(function(){http.get("https://dgsa25-607e2822721e.herokuapp.com/")},360000);
 //setInterval(function(){http.get("https://dgaccra25-097de5a84e3c.herokuapp.com/")},360000);
 //setInterval(function(){http.get("https://dg-brazil25-1cf9c90c3b1f.herokuapp.com/")},360000);
